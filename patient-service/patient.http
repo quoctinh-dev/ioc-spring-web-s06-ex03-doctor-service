@@ -1,0 +1,13 @@
+### create patient
+POST localhost:8081//api/v1/patients
+Content-Type: application/json
+
+{
+  "id": 1,
+  "fullName": "Nguyen Van A",
+  "dateOfBirth": "1995-05-15",
+  "gender": "Nam",
+  "phoneNumber": "0901234567",
+  "address": "Ho Chi Minh City",
+  "medicalHistory": "Di ung penicillin"
+}
